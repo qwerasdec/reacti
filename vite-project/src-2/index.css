@@ -1,0 +1,108 @@
+.dish-list-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: 'Microsoft YaHei', Arial, sans-serif;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 300px;
+  padding: 8px 12px;
+  border: 1px solid #e6e6e6;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.search-input:focus {
+  border-color: #409eff;
+}
+
+.dish-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.dish-table th {
+  /* background: #f5f7fa; */
+  color: #333;
+  font-weight: 600;
+  padding: 12px;
+  text-align: left;
+  border-bottom: 2px solid #e6e6e6;
+}
+
+.dish-table td {
+  padding: 12px;
+  border-bottom: 1px solid #e6e6e6;
+  color: #666;
+}
+
+.status-active {
+  color: #67c23a;
+  font-weight: 600;
+}
+
+
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn-stop {
+  background: #f56c6c;
+  color: #fff;
+}
+
+.btn-start {
+  background: #67c23a;
+  color: #fff;
+}
+
+.btn-delete {
+  background: #909399;
+  color: #fff;
+}
+
+.empty-tip {
+  text-align: center;
+  color: #999;
+  padding: 40px 0;
+}
+
+
+
+.page-btn {
+  padding: 6px 12px;
+  border: 1px solid #e6e6e6;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  color: #666;
+}
+
+.page-btn:disabled {
+  cursor: not-allowed;
+  color: #ccc;
+}
+
+.current-page {
+  padding: 6px 12px;
+  color: #409eff;
+  font-weight: 600;
+}
