@@ -1,38 +1,31 @@
-import { useState } from 'react';
-import Login from './Login';
-import Quiz from './Quiz';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import Login from './components/Login';
+import WriteArticle from './components/WriteArticle';
 
-// 模拟题目数据
-const questions = [
-  {
-    id: 1,
-    title: 'p标签是干什么用的?',
-    options: [
-      '实现换行的',
-      '显示图片的',
-      '制作按钮的',
-      '实现分段的'
-    ],
-    correctAnswer: '实现分段的'
-  },
-  // 可添加更多题目...
-];
+// 鉴权组件
+const RequireAuth = ({ children }) => {
+  const isLogin = !!localStorage.getItem('token');
+  const location = useLocation();
+  return isLogin ? children : <Navigate to="/login" state={{ from: location }} replace />;
+};
 
-export default function App() {
-  const [isLogin, setIsLogin] = useState(false);
-  const [username, setUsername] = useState('');
-
+function App() {
   return (
-    <div>
-      {!isLogin ? (
-        <Login setIsLogin={setIsLogin} setUsername={setUsername} />
-      ) : (
-        <Quiz 
-          username={username} 
-          questions={questions} 
-          setIsLogin={setIsLogin} 
+    <BrowserRouter>
+      <Routes>
+        <Route path="/login" element={<Login />} />
+        <Route 
+          path="/write" 
+          element={
+            <RequireAuth>
+              <WriteArticle />
+            </RequireAuth>
+          } 
         />
-      )}
-    </div>
+        <Route path="*" element={<Navigate to="/login" />} />
+      </Routes>
+    </BrowserRouter>
   );
 }
+
+export default App;
