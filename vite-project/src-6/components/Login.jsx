@@ -26,7 +26,7 @@ const Login = () => {
   const handleLogin = () => {
     if (!validate()) return;
     // 测试账号：13812345678 / 123456
-    if (form.phone === '13812345678' && form.password === '123456') {
+    if (form.phone === '18532651077' && form.password === '123456') {
       localStorage.setItem('token', 'fake-token-123'); // 存token
       navigate(from, { replace: true });
     } else {
@@ -46,7 +46,7 @@ const Login = () => {
           value={form.phone}
           onChange={(e) => setForm({ ...form, phone: e.target.value })}
           style={{ width: '100%', padding: '8px', boxSizing: 'border-box' }}
-          placeholder="测试账号：13812345678"
+          
         />
       </div>
       
@@ -57,7 +57,7 @@ const Login = () => {
           value={form.password}
           onChange={(e) => setForm({ ...form, password: e.target.value })}
           style={{ width: '100%', padding: '8px', boxSizing: 'border-box' }}
-          placeholder="测试密码：123456"
+          
         />
       </div>
       
