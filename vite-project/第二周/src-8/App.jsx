@@ -134,7 +134,7 @@ const HouseList = () => {
   };
 
   const filteredHouses = getFilteredHouses();
-
+q
   // 清空所有条件
   const clearAll = () => {
     setSearchKeyword('');
@@ -168,8 +168,7 @@ const HouseList = () => {
               <span 
                 key={idx} 
                 className="history-item"
-                onClick={() => setSearchKeyword(item)}
-              >
+                onClick={() => setSearchKeyword(item)}>
                 {item}
               </span>
             ))}
@@ -225,12 +224,12 @@ const HouseList = () => {
           <option value="priceAsc">价格升序</option>
           <option value="priceDesc">价格降序</option>
           <option value="areaAsc">面积升序</option>
-        </select>
+        </select> 
         <button onClick={clearAll} className="clear-all-btn">清空条件</button>
       </div>
 
-      {/* 房源列表（纯数据） */}
-      <div className="house-list">
+      {/* 房源列表（纯数据） */}  
+      <div className="house-list">  
         {filteredHouses.length > 0 ? (
           filteredHouses.map(house => (
             <div key={house.id} className="house-item">
@@ -257,7 +256,7 @@ const HouseList = () => {
         )}
       </div>
     </div>
-  );
+  );  
 };
 
 export default HouseList;

@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-route
 import Login from './components/Login';
 import WriteArticle from './components/WriteArticle';
 
-// 鉴权组件
+
 const RequireAuth = ({ children }) => {
   const isLogin = !!localStorage.getItem('token');
   const location = useLocation();

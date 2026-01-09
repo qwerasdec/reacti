@@ -8,10 +8,10 @@ const Login = () => {
   const location = useLocation();
   const from = location.state?.from?.pathname || '/write';
 
-  // 表单校验
+
   const validate = () => {
     if (!/^1[3-9]\d{9}$/.test(form.phone)) {
-      setError('手机号格式错误（11位，以13/14/15开头）');
+      alert('手机号格式错误，请输入正确手机号')
       return false;
     }
     if (form.password.length < 6) {
@@ -22,10 +22,9 @@ const Login = () => {
     return true;
   };
 
-  // 纯前端登录（无需后端）
   const handleLogin = () => {
     if (!validate()) return;
-    // 测试账号：13812345678 / 123456
+
     if (form.phone === '18532651077' && form.password === '123456') {
       localStorage.setItem('token', 'fake-token-123'); // 存token
       navigate(from, { replace: true });
