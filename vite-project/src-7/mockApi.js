@@ -24,7 +24,7 @@ export const mockApi = {
   },
   // 添加地址
   addAddress: (data) => Promise.resolve({ code: 200, data }),
-  // 编辑地址
+  // 编辑地址   
   editAddress: (data) => Promise.resolve({ code: 200, data }),
   // 删除地址
   deleteAddress: (id) => Promise.resolve({ code: 200, id })

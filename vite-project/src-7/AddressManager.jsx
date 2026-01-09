@@ -155,8 +155,7 @@ const AddressManager = () => {
           {isAdd && (
             <button 
               onClick={activeAddr ? handleSaveEdit : handleAdd}
-              style={{ padding: "6px 12px", cursor: "pointer", backgroundColor: "#4CAF50", color: "white", border: "none", borderRadius: "4px" }}
-            >
+              style={{ padding: "6px 12px", cursor: "pointer", backgroundColor: "#4CAF50", color:"white", border: "none", borderRadius: "4px" }}>
               保存
             </button>
           )}

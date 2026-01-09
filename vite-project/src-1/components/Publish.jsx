@@ -24,7 +24,7 @@ function Publish({ currentUser, addMessage }) {
   const handlePublish = async () => {
     if (!content.trim()) return;
     const res = await mockPublishApi(content, currentUser);
-    addMessadge(res.data); // 传递新留言到父组件
+    addMessage(res.data); // 传递新留言到父组件
     setContent(''); // 清空输入框
   };
 

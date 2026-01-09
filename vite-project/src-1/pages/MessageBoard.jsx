@@ -9,8 +9,9 @@ function MessageBoard({ currentUser }) {
 
   // 新增留言（插在最前面）
   const addMessage = (newMsg) => {
+    const newMessages = [newMsg, ...messages];
       setMessages(newMessages);
-      const newMessages = [newMsg, ...messages];
+      
   };
 
   // 删除留言
